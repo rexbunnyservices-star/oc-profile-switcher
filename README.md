@@ -38,17 +38,17 @@ Building systems that drive measurable results — AI automation, n8n workflows,
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/stats-dark.svg" />
-  <img src="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/stats-light.svg" alt="GitHub stats: 116 contributions in the last 12 months. Current streak: 1 day, Longest streak: 2 days, Commits: 103 past year, All-time: 116 since 2026, Best week: 35 in 7 days, On GitHub: 5 months." width="100%" />
+  <img src="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/stats-light.svg" alt="GitHub stats: 121 contributions in the last 12 months. Current streak: 2 days, Longest streak: 2 days, Commits: 108 past year, All-time: 121 since 2026, Best week: 32 in 7 days, On GitHub: 5 months." width="100%" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/3d-dark.svg" />
-  <img src="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/3d-light.svg" alt="3D contribution landscape: 116 contributions in the last year" width="100%" />
+  <img src="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/3d-light.svg" alt="3D contribution landscape: 121 contributions in the last year" width="100%" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/languages-dark.svg" />
-  <img src="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/languages-light.svg" alt="Most used languages (by commits): Astro 48.3%, CSS 29.0%, HTML 14.3%, TypeScript 5.2%, PowerShell 1.6%, JavaScript 1.6%" width="100%" />
+  <img src="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/languages-light.svg" alt="Most used languages (by commits): Astro 46.0%, CSS 26.7%, HTML 13.4%, JavaScript 7.5%, TypeScript 4.9%, PowerShell 1.5%" width="100%" />
 </picture>
 
 <table>
