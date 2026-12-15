@@ -38,34 +38,34 @@ Building systems that drive measurable results — AI automation, n8n workflows,
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/stats-dark.svg" />
-  <img src="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/stats-light.svg" alt="GitHub stats: 122 contributions in the last 12 months. Current streak: 0 days, Longest streak: 2 days, Commits: 109 past year, All-time: 122 since 2026, Best week: 40 in 7 days, On GitHub: 5 months." width="100%" />
+  <img src="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/stats-light.svg" alt="GitHub stats: 150 contributions in the last 12 months. Current streak: 1 day, Longest streak: 2 days, Commits: 137 past year, All-time: 150 since 2026, Best week: 50 in 7 days, On GitHub: 5 months." width="100%" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/3d-dark.svg" />
-  <img src="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/3d-light.svg" alt="3D contribution landscape: 122 contributions in the last year" width="100%" />
+  <img src="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/3d-light.svg" alt="3D contribution landscape: 150 contributions in the last year" width="100%" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/languages-dark.svg" />
-  <img src="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/languages-light.svg" alt="Most used languages (by commits): Astro 45.6%, CSS 29.3%, HTML 17.5%, TypeScript 4.9%, PowerShell 1.5%, JavaScript 1.2%" width="100%" />
+  <img src="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/languages-light.svg" alt="Most used languages (by commits): Astro 36.1%, CSS 27.1%, HTML 22.3%, JavaScript 9.4%, TypeScript 3.9%, PowerShell 1.2%" width="100%" />
 </picture>
 
 <table>
   <tr>
     <td width="50%">
-<a href="https://github.com/rexbunnyservices-star/oc-profile-switcher">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/repo-rexbunnyservices-star-oc-profile-switcher-dark.svg" />
-  <img src="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/repo-rexbunnyservices-star-oc-profile-switcher-light.svg" alt="oc-profile-switcher: OC Profile Switcher - Windows always-on-top account switcher for OpenCode. Privacy-first, no credentials exposed. Built for free unlimited AI usage workflows." width="100%" />
-</picture>
-</a>
-    </td>
-    <td width="50%">
 <a href="https://github.com/rexbunnyservices-star/crystal-banquet-farm-house-demo">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/repo-rexbunnyservices-star-crystal-banquet-farm-house-demo-dark.svg" />
   <img src="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/repo-rexbunnyservices-star-crystal-banquet-farm-house-demo-light.svg" alt="crystal-banquet-farm-house-demo: Matching-theme demo website for THE CRYSTAL BANQUET AND FARM house" width="100%" />
+</picture>
+</a>
+    </td>
+    <td width="50%">
+<a href="https://github.com/rexbunnyservices-star/oc-profile-switcher">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/repo-rexbunnyservices-star-oc-profile-switcher-dark.svg" />
+  <img src="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/repo-rexbunnyservices-star-oc-profile-switcher-light.svg" alt="oc-profile-switcher: OC Profile Switcher - Windows always-on-top account switcher for OpenCode. Privacy-first, no credentials exposed. Built for free unlimited AI usage workflows." width="100%" />
 </picture>
 </a>
     </td>
