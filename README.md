@@ -54,18 +54,18 @@ Building systems that drive measurable results — AI automation, n8n workflows,
 <table>
   <tr>
     <td width="50%">
-<a href="https://github.com/rexbunnyservices-star/crystal-banquet-farm-house-demo">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/repo-rexbunnyservices-star-crystal-banquet-farm-house-demo-dark.svg" />
-  <img src="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/repo-rexbunnyservices-star-crystal-banquet-farm-house-demo-light.svg" alt="crystal-banquet-farm-house-demo: Matching-theme demo website for THE CRYSTAL BANQUET AND FARM house" width="100%" />
-</picture>
-</a>
-    </td>
-    <td width="50%">
 <a href="https://github.com/rexbunnyservices-star/oc-profile-switcher">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/repo-rexbunnyservices-star-oc-profile-switcher-dark.svg" />
   <img src="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/repo-rexbunnyservices-star-oc-profile-switcher-light.svg" alt="oc-profile-switcher: OC Profile Switcher - Windows always-on-top account switcher for OpenCode. Privacy-first, no credentials exposed. Built for free unlimited AI usage workflows." width="100%" />
+</picture>
+</a>
+    </td>
+    <td width="50%">
+<a href="https://github.com/rexbunnyservices-star/crystal-banquet-farm-house-demo">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/repo-rexbunnyservices-star-crystal-banquet-farm-house-demo-dark.svg" />
+  <img src="https://raw.githubusercontent.com/rexbunnyservices-star/oc-profile-switcher/profilescape-output/repo-rexbunnyservices-star-crystal-banquet-farm-house-demo-light.svg" alt="crystal-banquet-farm-house-demo: Matching-theme demo website for THE CRYSTAL BANQUET AND FARM house" width="100%" />
 </picture>
 </a>
     </td>
